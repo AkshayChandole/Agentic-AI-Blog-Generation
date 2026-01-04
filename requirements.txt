@@ -1,9 +1,10 @@
+fastapi
 langchain
-langgraph
+langchain-google-genai
 langchain_community
 langchain_core
-langchain_groq
-fastapi
+langgraph
+langgraph-cli[inmem]
+python-dotenv
 uvicorn
 watchdog
-langgraph-cli[inmem]
